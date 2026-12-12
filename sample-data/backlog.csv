@@ -1,0 +1,9 @@
+key,summary,priority,story_points,status,sprint
+COTSH-1,Create Customer Order,High,5,Done,Sprint 1
+COTSH-3,View All Customer Orders,High,3,In Progress,Sprint 1
+COTSH-4,Update Order Status,High,5,To Do,Sprint 1
+COTSH-9,Retrospective Action: Review Acceptance Criteria,Medium,,To Do,Sprint 1
+COTSH-5,Search Customer Orders,Medium,,To Do,Backlog
+COTSH-6,Highlight Overdue Orders,Medium,,To Do,Backlog
+COTSH-7,Daily Order Report,Low,,To Do,Backlog
+COTSH-10,Blocker - API not responding,High,,To Do,Backlog

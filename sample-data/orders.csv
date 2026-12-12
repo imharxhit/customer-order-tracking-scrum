@@ -1,0 +1,8 @@
+order_id,customer_name,phone,item,order_date,due_date,status
+ORD-1001,Neha Tomar,9000000101,Cotton kurta - size M,2026-12-08,2026-12-12,In Progress
+ORD-1002,Aarav Sharma,,Formal shirt - blue - size L,2026-12-09,2026-12-13,Confirmed
+ORD-1003,Meera Kushwah,9000000103,Banarasi-style saree,2026-12-09,2026-12-14,Ready
+ORD-1004,Rahul Rathore,,Kids festive kurta - size 6,2026-12-10,2026-12-15,New
+ORD-1005,Pooja Sengar,9000000105,Cotton suit set - size M,2026-12-10,2026-12-16,In Progress
+ORD-1006,Isha Verma,9000000106,Cotton dupatta,2026-12-04,2026-12-09,Delivered
+ORD-1007,Kabir Joshi,9000000107,Bandhgala jacket - size 40,2026-12-03,2026-12-10,In Progress
