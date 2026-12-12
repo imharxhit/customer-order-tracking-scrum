@@ -17,7 +17,7 @@ I wrote user stories, acceptance criteria and a backlog, planned Sprint 1, and k
 
 Sprint 1 runs 11 to 25 Dec. When I took the screenshot, Create Customer Order was Done, View All Customer Orders was In Progress, and Update Order Status was still To Do. A retro action (COTSH-9) was also in the sprint. Search, Overdue and Daily Report were in the backlog, along with a blocker task, COTSH-10.
 
-That is a snapshot of one day. The sprint isn't finished and I'm not claiming it is.
+That is a snapshot of one day. The sprint isn't finished yet.
 
 ## Still to do in Jira
 
